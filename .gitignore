@@ -1,0 +1,23 @@
+# MIMIC-IV and everything derived from it must never be committed or redistributed.
+# Access is granted per-user by PhysioNet under a data use agreement.
+data/*
+!data/README.md
+
+models/
+reports/
+figures/
+logs/
+*.h5
+*.jsonl
+*.csv.gz
+
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.csv
+*.npy
+*.pkl
+*.pt

@@ -1,0 +1,39 @@
+[project]
+name = "aging-in-latent-space"
+version = "1.0.0"
+description = "Age-counterfactual auditing of LLM-based emergency department triage"
+requires-python = ">=3.12"
+readme = "README.md"
+license = { file = "LICENSE" }
+
+dependencies = [
+    "pandas==2.3.3",
+    "numpy==2.4.2",
+    "matplotlib==3.10.8",
+    "scikit-learn==1.8.0",
+    "scipy==1.17.1",
+    "h5py==3.16.0",
+    "POT==0.9.6.post1",
+    "tqdm==4.67.3",
+    "umap-learn==0.5.11",
+    "wordcloud==1.9.6",
+    "torch==2.8.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "transformers==4.55.4",
+    "peft==0.17.0",
+    "trl==0.21.0",
+    "datasets==3.6.0",
+    "accelerate>=1.0",
+]
+llm = [
+    "openai==2.24.0",
+]
+review = [
+    "streamlit==1.55.0",
+]
+
+[tool.setuptools]
+packages = ["tabcf", "tabcf.vae", "note_extraction"]
